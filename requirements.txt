@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+Pillow
+torch
+rasterio
+mobile-sam
+streamlit-image-coordinates
