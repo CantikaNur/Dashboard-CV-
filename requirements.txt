@@ -6,3 +6,6 @@ torch
 rasterio
 mobile-sam
 streamlit-image-coordinates
+torchvision
+opencv-python-headless
+git+https://github.com/ChaoningZhang/MobileSAM.git
